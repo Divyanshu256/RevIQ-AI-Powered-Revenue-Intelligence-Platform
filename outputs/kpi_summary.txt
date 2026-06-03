@@ -1,0 +1,25 @@
+REVIQ KPI SUMMARY
+==================
+Total Revenue:  $2,297,201
+Total Profit:   $286,397
+Gross Margin:   12.47%
+Total Orders:   5009
+Avg Order Size: $459
+
+CATEGORY BREAKDOWN:
+                  Revenue    Profit  Orders
+Category                                   
+Furniture        742000.0   18451.0    1764
+Office Supplies  719047.0  122491.0    3742
+Technology       836154.0  145455.0    1544
+
+REGIONAL PERFORMANCE:
+          Revenue    Profit  Margin%
+Region                              
+Central  501240.0   39706.0      7.9
+East     678781.0   91523.0     13.5
+South    391722.0   46749.0     11.9
+West     725458.0  108418.0     14.9
+
+ANOMALIES:
+- Loss-making orders: 1871, total $156,131
